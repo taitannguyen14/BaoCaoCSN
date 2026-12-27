@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DM01",
+    "name": "Công nghệ thông tin"
+  },
+  {
+    "id": "DM02",
+    "name": "Kinh tế - Quản lý"
+  },
+  {
+    "id": "DM03",
+    "name": "Luật - Quản lý nhà nước"
+  },
+  {
+    "id": "DM04",
+    "name": "Ngoại ngữ"
+  },
+  {
+    "id": "DM05",
+    "name": "Khoa học sức khỏe"
+  },
+  {
+    "id": "DM06",
+    "name": "Nông nghiệp - Môi trường"
+  },
+  {
+    "id": "DM07",
+    "name": "Đại cương"
+  }
+]

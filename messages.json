@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TN_1797657619424",
+    "name": "Lê Văn B",
+    "email": "levanb@gmail.com",
+    "subject": "Shahbah",
+    "content": "áasasa",
+    "createdAt": "2026-12-19T05:20:19.424Z",
+    "status": "Chưa xử lý"
+  },
+  {
+    "id": "TN_1797769140377",
+    "name": "Lê Văn B",
+    "email": "levanb@gmail.com",
+    "subject": "Giá cả sách",
+    "content": "Giá cả của 1 số sách quá đắt",
+    "createdAt": "2026-12-20T12:19:00.377Z",
+    "status": "Chưa xử lý"
+  }
+]

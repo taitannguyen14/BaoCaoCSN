@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ND_1797647495596_keqor",
+    "name": "Nguyễn Tấn Tài",
+    "email": "taitannguyen1401@gmail.com",
+    "passwordHash": "$2b$12$9tMhf.qhq6DeqMY.Z5Z1lOkYVrWrhm/1C4rS3FUvPmh3HiRtEKSeO",
+    "role": "Chủ",
+    "createdAt": "2026-12-19T02:31:35.971Z"
+  },
+  {
+    "id": "ND_1797650125760_a9qe1",
+    "name": "Lê Văn B",
+    "email": "levanb@gmail.com",
+    "passwordHash": "$2b$12$/XRZmPhbDwxbX/2vQVo6M.9NqwR9kxPDEbEVJlcQyq9yIc2U2qXSe",
+    "role": "Khách",
+    "createdAt": "2026-12-19T03:15:26.071Z"
+  },
+  {
+    "id": "ND_1798079796889_yz7th",
+    "name": "Nguyễn Thị A",
+    "email": "nguyenthia@gmail.com",
+    "passwordHash": "$2b$12$/2iYAFht9GvDtf1I6mJQju4eVzZoVyaF0y0603JFrp0Wo6xsdE86i",
+    "role": "Khách",
+    "createdAt": "2026-12-24T02:36:37.649Z"
+  }
+]

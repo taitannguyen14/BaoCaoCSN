@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TraoSách TVU - Nền tảng trao đổi sách dành cho cộng đồng sinh viên Trường Đại học Trà Vinh.">
+  <meta name="theme-color" content="#1769e8">
+  <title>TraoSách TVU | Kết nối tri thức sinh viên</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">T</span>
+      <span class="brand-name">TRAO<span>SÁCH</span><b>.</b>
+        <small>TRƯỜNG ĐẠI HỌC TRÀ VINH</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#home">Trang chủ</a>
+      <a href="#books">Tủ sách</a>
+      <a href="#categories">Danh mục</a>
+      <a href="#how">Cách hoạt động</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+
+   
+<div class="header-actions">
+  <button class="login-button" id="loginOpen">Đăng nhập</button>
+  <button class="login-button" id="adminOpen" hidden>Quản trị</button>
+  <button class="button button-primary" id="sellOpen">Đăng sách <span>↗</span></button>
+</div>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          KHÔNG GIAN SÁCH CỦA SINH VIÊN TVU
+        </div>
+
+        <h1>
+          Sách hay<br>
+          <span>trao tay.</span><br>
+          Tri thức <em>lan xa.</em>
+        </h1>
+
+        <p class="hero-description">
+          Một cuốn sách có thể bắt đầu một hành trình mới.
+          Tìm sách, chia sẻ giáo trình và kết nối với những người bạn
+          cùng học tập tại Đại học Trà Vinh.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#books">
+            Khám phá tủ sách <span>↗</span>
+          </a>
+          <button class="button button-light button-large" id="heroSell">
+            + Chia sẻ sách
+          </button>
+        </div>
+
+        <div class="hero-bottom-note">
+          <span class="hero-note-line"></span>
+          <span>ĐỌC · CHIA SẺ · KẾT NỐI</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-blue-shape"></div>
+        <div class="hero-image-main">
+          <img
+            src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1400&q=85"
+            alt="Không gian thư viện với nhiều kệ sách"
+          >
+        </div>
+
+        <div class="hero-floating-card">
+          <span class="floating-card-label">MỘT CUỐN SÁCH</span>
+          <strong>Mở ra<br>nhiều chân trời.</strong>
+          <span class="floating-card-arrow">↗</span>
+        </div>
+
+        <div class="hero-side-label">TRAOSÁCH TVU — 2026</div>
+        <div class="hero-number">01<span>/</span>07</div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div class="quick-strip-item">
+        <span class="quick-symbol">01</span>
+        <span>TRAO ĐI SÁCH CŨ</span>
+      </div>
+      <div class="quick-strip-item">
+        <span class="quick-symbol">02</span>
+        <span>TÌM KIẾM GIÁO TRÌNH</span>
+      </div>
+      <div class="quick-strip-item">
+        <span class="quick-symbol">03</span>
+        <span>KẾT NỐI SINH VIÊN</span>
+      </div>
+      <div class="quick-strip-item quick-strip-highlight">
+        <span>TVU</span>
+        <span>CÙNG NHAU LAN TỎA TRI THỨC</span>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="intro-heading">
+        <div>
+          <p class="eyebrow"><span>01</span> / VỀ TRAOSÁCH TVU</p>
+          <h2>Không chỉ là<br>một cuốn sách.</h2>
+        </div>
+        <p class="intro-description">
+          TraoSách TVU là nơi những cuốn sách tiếp tục hành trình của mình,
+          từ sinh viên này đến sinh viên khác. Tiết kiệm hơn, thuận tiện hơn
+          và cùng nhau xây dựng văn hóa đọc.
+        </p>
+      </div>
+
+      <div class="intro-cards">
+        <article class="intro-card intro-card-blue">
+          <span class="intro-card-number">01</span>
+          <div>
+            <h3>Chia sẻ dễ dàng</h3>
+            <p>Đăng sách bạn không còn sử dụng để những người khác có thể tìm thấy.</p>
+          </div>
+          <span class="intro-card-arrow">↗</span>
+        </article>
+
+        <article class="intro-card intro-card-white">
+          <span class="intro-card-number">02</span>
+          <div>
+            <h3>Tìm kiếm nhanh chóng</h3>
+            <p>Khám phá sách theo tên, tác giả và lĩnh vực học tập.</p>
+          </div>
+          <span class="intro-card-arrow">↗</span>
+        </article>
+
+        <article class="intro-card intro-card-white">
+          <span class="intro-card-number">03</span>
+          <div>
+            <h3>Kết nối trực tiếp</h3>
+            <p>Chủ động liên hệ người đăng để trao đổi và nhận sách.</p>
+          </div>
+          <span class="intro-card-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section books-section" id="books">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span>02</span> / TỦ SÁCH CỘNG ĐỒNG</p>
+          <h2>Cuốn sách tiếp theo<br><em>đang chờ bạn.</em></h2>
+        </div>
+
+        <a class="section-more-link" href="#categories">
+          Khám phá danh mục <span>↗</span>
+        </a>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Tìm tên sách, tác giả...">
+        </label>
+
+        <select id="categoryFilter" aria-label="Lọc theo danh mục">
+          <option value="">Tất cả danh mục</option>
+        </select>
+
+        <select id="sortFilter" aria-label="Sắp xếp sách">
+          <option value="newest">Mới đăng</option>
+          <option value="price-asc">Giá thấp đến cao</option>
+          <option value="price-desc">Giá cao đến thấp</option>
+        </select>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <div class="empty-state">Đang tải danh sách sách...</div>
+      </div>
+
+      <div class="books-bottom">
+        <span>MỘT CUỐN SÁCH CŨ — MỘT CƠ HỘI MỚI</span>
+        <a href="#home">Trở về đầu trang ↑</a>
+      </div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="categories-inner">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span>03</span> / KHÔNG GIAN HỌC TẬP</p>
+            <h2>Tìm đúng sách.<br><em>Đúng lĩnh vực.</em></h2>
+          </div>
+          <p class="categories-description">
+            Từ công nghệ đến kinh tế, từ ngoại ngữ đến kiến thức đại cương.
+            Chọn lĩnh vực bạn đang quan tâm để khám phá tủ sách.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card category-card-main" type="button" data-category-name="Công nghệ thông tin">
+            <span class="category-index">01 / TECHNOLOGY</span>
+            <h3>Công nghệ<br>thông tin</h3>
+            <span class="category-card-bottom">Lập trình, phần mềm và công nghệ <b>↗</b></span>
+          </button>
+
+          <button class="category-card" type="button" data-category-name="Kinh tế - Quản lý">
+            <span class="category-index">02 / BUSINESS</span>
+            <h3>Kinh tế<br>- Quản lý</h3>
+            <span class="category-card-bottom">Kinh doanh và quản trị <b>↗</b></span>
+          </button>
+
+          <button class="category-card" type="button" data-category-name="Luật - Quản lý nhà nước">
+            <span class="category-index">03 / LAW</span>
+            <h3>Luật - Quản lý<br>nhà nước</h3>
+            <span class="category-card-bottom">Pháp luật và quản lý <b>↗</b></span>
+          </button>
+
+          <button class="category-card" type="button" data-category-name="Ngoại ngữ">
+            <span class="category-index">04 / LANGUAGE</span>
+            <h3>Ngoại ngữ</h3>
+            <span class="category-card-bottom">Học tập và thực hành <b>↗</b></span>
+          </button>
+
+          <button class="category-card" type="button" data-category-name="Khoa học sức khỏe">
+            <span class="category-index">05 / HEALTH</span>
+            <h3>Khoa học<br>sức khỏe</h3>
+            <span class="category-card-bottom">Y tế và chăm sóc sức khỏe <b>↗</b></span>
+          </button>
+
+          <button class="category-card" type="button" data-category-name="Nông nghiệp - Môi trường">
+            <span class="category-index">06 / ENVIRONMENT</span>
+            <h3>Nông nghiệp<br>- Môi trường</h3>
+            <span class="category-card-bottom">Nông nghiệp bền vững <b>↗</b></span>
+          </button>
+
+          <button class="category-card category-card-last" type="button" data-category-name="Đại cương">
+            <span class="category-index">07 / GENERAL</span>
+            <h3>Kiến thức<br>đại cương</h3>
+            <span class="category-card-bottom">Giáo trình nền tảng <b>↗</b></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section" id="how">
+      <div class="feature-photo">
+        <img
+          src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=1200&q=85"
+          alt="Sinh viên đọc sách và học tập"
+        >
+        <span class="feature-photo-label">LEARN TOGETHER — GROW TOGETHER</span>
+      </div>
+
+      <div class="feature-copy">
+        <p class="eyebrow"><span>04</span> / GIÁ TRỊ CHIA SẺ</p>
+        <h2>Tri thức không<br>nên <em>đứng yên.</em></h2>
+        <p>
+          Một cuốn sách có thể đã hoàn thành hành trình với bạn,
+          nhưng lại là khởi đầu của một hành trình mới với người khác.
+          Hãy để những giá trị tốt đẹp được tiếp tục lan tỏa.
+        </p>
+        <a class="button button-primary" href="#books">Tìm sách ngay <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section process-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span>05</span> / BẮT ĐẦU THẬT ĐƠN GIẢN</p>
+          <h2>Ba bước để<br><em>trao đi tri thức.</em></h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-item">
+          <span class="process-number">01</span>
+          <div class="process-line"></div>
+          <h3>Tạo tài khoản</h3>
+          <p>Đăng ký tài khoản để tham gia cộng đồng TraoSách TVU.</p>
+        </article>
+
+        <article class="process-item">
+          <span class="process-number">02</span>
+          <div class="process-line"></div>
+          <h3>Đăng thông tin sách</h3>
+          <p>Thêm hình ảnh, tên sách, giá và thông tin liên hệ.</p>
+        </article>
+
+        <article class="process-item">
+          <span class="process-number">03</span>
+          <div class="process-line"></div>
+          <h3>Kết nối trao đổi</h3>
+          <p>Tìm người phù hợp và trao đổi sách trực tiếp.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="community-section">
+      <div class="community-photo">
+        <img
+          src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85"
+          alt="Cộng đồng sinh viên cùng học tập"
+        >
+      </div>
+
+      <div class="community-copy">
+        <p class="eyebrow">CỘNG ĐỒNG SINH VIÊN TVU</p>
+        <h2>Đọc cùng nhau.<br><em>Lớn lên cùng nhau.</em></h2>
+        <p>
+          Cùng tạo nên một cộng đồng sinh viên biết chia sẻ,
+          biết tận dụng giá trị của sách và luôn sẵn sàng
+          hỗ trợ nhau trong học tập.
+        </p>
+        <button class="button button-white" id="communitySell">
+          Chia sẻ cuốn sách của bạn <span>↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow"><span>06</span> / KẾT NỐI VỚI CHÚNG TÔI</p>
+        <h2>Ý kiến của bạn<br><em>rất quan trọng.</em></h2>
+        <p>
+          Gửi lời nhắn, góp ý hoặc đề xuất để TraoSách TVU
+          ngày càng hoàn thiện và hữu ích hơn với sinh viên.
+        </p>
+        <div class="contact-decoration">LET'S<br>CONNECT<span>.</span></div>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <label>
+          Họ và tên
+          <input name="name" required placeholder="Tên của bạn">
+        </label>
+
+        <label>
+          Email
+          <input name="email" type="email" required placeholder="email@example.com">
+        </label>
+
+        <label>
+          Chủ đề
+          <input name="subject" placeholder="Bạn muốn trao đổi về...">
+        </label>
+
+        <label>
+          Nội dung
+          <textarea name="content" rows="4" required placeholder="Viết lời nhắn của bạn"></textarea>
+        </label>
+
+        <button class="button button-primary" type="submit">
+          Gửi lời nhắn <span>↗</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#home">
+          <span class="brand-mark">T</span>
+          <span class="brand-name">TRAO<span>SÁCH</span><b>.</b>
+            <small>TRƯỜNG ĐẠI HỌC TRÀ VINH</small>
+          </span>
+        </a>
+        <p>Không gian trao đổi sách dành cho sinh viên Trường Đại học Trà Vinh.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Khám phá</h3>
+        <a href="#home">Trang chủ</a>
+        <a href="#books">Tủ sách</a>
+        <a href="#categories">Danh mục</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>TraoSách TVU</h3>
+        <a href="#how">Cách hoạt động</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="#books">Chia sẻ sách</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 TRAOSACH TVU</span>
+      <span>LAN TỎA TRI THỨC · KẾT NỐI CỘNG ĐỒNG</span>
+    </div>
+  </footer>
+
+  <dialog id="authDialog" class="dialog">
+    <form method="dialog" class="dialog-close">
+      <button aria-label="Đóng">×</button>
+    </form>
+
+    <p class="eyebrow">TÀI KHOẢN TVU</p>
+    <h2 id="authTitle">Chào mừng trở lại.</h2>
+
+    <form id="authForm" class="stack-form">
+      <label id="nameWrap" hidden>
+        Họ và tên
+        <input name="name" autocomplete="name">
+      </label>
+
+      <label>
+        Email
+        <input name="email" type="email" required autocomplete="email">
+      </label>
+
+      <label>
+        Mật khẩu
+        <input name="password" type="password" required minlength="8" autocomplete="current-password">
+      </label>
+
+      <button class="button button-primary" id="authSubmit" type="submit">Đăng nhập</button>
+    </form>
+
+    <p class="dialog-switch" id="authSwitch">
+      Chưa có tài khoản? <button type="button">Đăng ký</button>
+    </p>
+  </dialog>
+
+  <dialog id="bookDialog" class="dialog dialog-wide">
+    <form method="dialog" class="dialog-close">
+      <button aria-label="Đóng">×</button>
+    </form>
+
+    <p class="eyebrow">CHIA SẺ SÁCH</p>
+    <h2>Đăng một cuốn sách.</h2>
+
+    <form id="bookForm" class="stack-form">
+      <label>
+        Tên sách
+        <input name="title" required maxlength="150">
+      </label>
+
+      <div class="form-row">
+        <label>
+          Tác giả
+          <input name="author">
+        </label>
+
+        <label>
+          Giá mong muốn (VNĐ)
+          <input name="price" type="number" min="0" required>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>
+          Danh mục
+          <select name="categoryId" id="bookCategory" required></select>
+        </label>
+
+        <label>
+          Tình trạng
+          <select name="condition">
+            <option>Tốt</option>
+            <option>Khá</option>
+            <option>Như mới</option>
+            <option>Có ghi chú</option>
+          </select>
+        </label>
+      </div>
+
+      <label>
+        Ảnh bìa sách
+        <input name="image" type="file" accept="image/jpeg,image/png,image/webp">
+      </label>
+
+      <label>
+        Thông tin liên hệ
+        <input name="contact" placeholder="Số điện thoại hoặc cách liên hệ">
+      </label>
+
+      <label>
+        Mô tả
+        <textarea name="description" rows="3"></textarea>
+      </label>
+
+      <button class="button button-primary" type="submit">Đăng sách <span>↗</span></button>
+    </form>
+  </dialog>
+
+  <dialog id="detailDialog" class="dialog dialog-wide"></dialog>
+
+<dialog id="adminDialog" class="dialog dialog-wide">
+  <form method="dialog" class="dialog-close">
+    <button aria-label="Đóng">×</button>
+  </form>
+
+  <p class="eyebrow">TRAOSÁCH TVU / ADMINISTRATION</p>
+  <h2>Trung tâm quản trị.</h2>
+  <p>Quản lý hoạt động và thành viên cộng đồng TraoSách TVU.</p>
+
+  <div class="admin-navigation">
+    <button type="button" class="button button-primary" data-admin-tab="overview">Tổng quan</button>
+    <button type="button" class="button button-light" data-admin-tab="books">Quản lý sách</button>
+    <button type="button" class="button button-light" data-admin-tab="users">Thành viên</button>
+    <button type="button" class="button button-light" data-admin-tab="messages">Liên hệ</button>
+  </div>
+
+  <section id="adminOverview" class="admin-section">
+    <h3>Tổng quan hệ thống</h3>
+
+    <div class="admin-stat-grid">
+      <article class="admin-stat-card">
+        <span>Tổng số sách</span>
+        <strong id="adminBookCount">0</strong>
+      </article>
+
+      <article class="admin-stat-card">
+        <span>Thành viên</span>
+        <strong id="adminUserCount">0</strong>
+      </article>
+
+      <article class="admin-stat-card">
+        <span>Tin nhắn liên hệ</span>
+        <strong id="adminMessageCount">0</strong>
+      </article>
+    </div>
+  </section>
+
+  <section id="adminBooks" class="admin-section" hidden>
+    <h3>Quản lý sách</h3>
+    <input id="adminBookSearch" type="search" placeholder="Tìm tên sách hoặc người đăng...">
+    <div id="adminBooksList">
+      <p>Đang tải danh sách sách...</p>
+    </div>
+  </section>
+
+  <section id="adminUsers" class="admin-section" hidden>
+    <h3>Quản lý thành viên</h3>
+    <input id="adminUserSearch" type="search" placeholder="Tìm tên hoặc email thành viên...">
+    <div id="adminUsersList">
+      <p>Đang tải danh sách thành viên...</p>
+    </div>
+  </section>
+
+  <section id="adminMessages" class="admin-section" hidden>
+    <h3>Quản lý liên hệ</h3>
+    <div id="adminMessagesList">
+      <p>Đang tải tin nhắn liên hệ...</p>
+    </div>
+  </section>
+  </dialog>
+
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
